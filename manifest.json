@@ -1,6 +1,6 @@
 {
 	"id": "start-page",
-	"name": "Startpage",
+        "name": "Home Page",
 	"version": "0.3.2",
 	"minAppVersion": "1.8.0",
 	"description": "Automatically opens a customized homepage upon startup, displaying pinned and recent notes.",

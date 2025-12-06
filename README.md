@@ -1,4 +1,4 @@
-# StartPage Plugin
+# Home Page Plugin
 
 English | [中文](README.CN.md)
 
@@ -41,7 +41,7 @@ A modern startup homepage plugin for Obsidian that provides a beautiful dashboar
 2. Go to the "Community plugins" tab
 3. Turn off "Safe mode"
 4. Click the "Browse" button
-5. Search for "StartPage"
+5. Search for "Home Page"
 6. Click install and enable the plugin
 
 ### Manual Installation
@@ -57,18 +57,18 @@ A modern startup homepage plugin for Obsidian that provides a beautiful dashboar
 ### Desktop Interface
 
 #### Light Theme
-<img src="Screenshots/startpage-desktop-light.png" alt="StartPage Desktop Light" width="600"/>
+<img src="Screenshots/startpage-desktop-light.png" alt="Home Page Desktop Light" width="600"/>
 
-*StartPage interface in light theme on desktop*
+*Home Page interface in light theme on desktop*
 
 <img src="Screenshots/setting-desktop-light.png" alt="Settings Desktop Light" width="600"/>
 
 *Plugin settings interface in light theme*
 
 #### Dark Theme
-<img src="Screenshots/startpage-desktop-dark.png" alt="StartPage Desktop Dark" width="600"/>
+<img src="Screenshots/startpage-desktop-dark.png" alt="Home Page Desktop Dark" width="600"/>
 
-*StartPage interface in dark theme on desktop*
+*Home Page interface in dark theme on desktop*
 
 <img src="Screenshots/setting-desktop-dark.png" alt="Settings Desktop Dark" width="600"/>
 
@@ -77,18 +77,18 @@ A modern startup homepage plugin for Obsidian that provides a beautiful dashboar
 ### Mobile Interface
 
 #### Light Theme
-<img src="Screenshots/startpage-mobile-light.png" alt="StartPage Mobile Light" width="400"/>
+<img src="Screenshots/startpage-mobile-light.png" alt="Home Page Mobile Light" width="400"/>
 
-*StartPage interface in light theme on mobile*
+*Home Page interface in light theme on mobile*
 
 <img src="Screenshots/setting-mobile-light.png" alt="Settings Mobile Light" width="400"/>
 
 *Plugin settings interface in light theme on mobile*
 
 #### Dark Theme
-<img src="Screenshots/startpage-mobile-dark.png" alt="StartPage Mobile Dark" width="400"/>
+<img src="Screenshots/startpage-mobile-dark.png" alt="Home Page Mobile Dark" width="400"/>
 
-*StartPage interface in dark theme on mobile*
+*Home Page interface in dark theme on mobile*
 
 <img src="Screenshots/setting-mobile-dark.png" alt="Settings Mobile Dark" width="400"/>
 
@@ -109,7 +109,7 @@ A modern startup homepage plugin for Obsidian that provides a beautiful dashboar
 ### Setting Pinned Notes
 
 1. Open Obsidian Settings.
-2. Find the "StartPage" settings tab.
+2. Find the "Home Page" settings tab.
 3. Click the "Select notes" button.
 4. Enter note names in the popup search box for fuzzy search.
 5. Select the notes to pin; they will be displayed in the "Pinned notes" section on the homepage.

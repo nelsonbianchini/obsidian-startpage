@@ -1,4 +1,4 @@
-# StartPage 插件
+# Home Page 插件
 
 [English](README.md) | 中文
 
@@ -41,7 +41,7 @@
 2. 进入"社区插件"选项卡。
 3. 关闭"安全模式"。
 4. 点击"浏览"按钮。
-5. 搜索"StartPage"。
+5. 搜索"Home Page"。
 6. 点击安装并启用插件。
 
 ### 手动安装
@@ -57,18 +57,18 @@
 ### 桌面端界面
 
 #### 浅色主题
-<img src="Screenshots/startpage-desktop-light.png" alt="StartPage Desktop Light" width="600"/>
+<img src="Screenshots/startpage-desktop-light.png" alt="Home Page Desktop Light" width="600"/>
 
-*桌面端浅色主题下的 StartPage 界面*
+*桌面端浅色主题下的 Home Page 界面*
 
 <img src="Screenshots/setting-desktop-light.png" alt="Settings Desktop Light" width="600"/>
 
 *浅色主题下的插件设置界面*
 
 #### 深色主题
-<img src="Screenshots/startpage-desktop-dark.png" alt="StartPage Desktop Dark" width="600"/>
+<img src="Screenshots/startpage-desktop-dark.png" alt="Home Page Desktop Dark" width="600"/>
 
-*桌面端深色主题下的 StartPage 界面*
+*桌面端深色主题下的 Home Page 界面*
 
 <img src="Screenshots/setting-desktop-dark.png" alt="Settings Desktop Dark" width="600"/>
 
@@ -77,18 +77,18 @@
 ### 移动端界面
 
 #### 浅色主题
-<img src="Screenshots/startpage-mobile-light.png" alt="StartPage Mobile Light" width="400"/>
+<img src="Screenshots/startpage-mobile-light.png" alt="Home Page Mobile Light" width="400"/>
 
-*移动端浅色主题下的 StartPage 界面*
+*移动端浅色主题下的 Home Page 界面*
 
 <img src="Screenshots/setting-mobile-light.png" alt="Settings Mobile Light" width="400"/>
 
 *移动端浅色主题下的插件设置界面*
 
 #### 深色主题
-<img src="Screenshots/startpage-mobile-dark.png" alt="StartPage Mobile Dark" width="400"/>
+<img src="Screenshots/startpage-mobile-dark.png" alt="Home Page Mobile Dark" width="400"/>
 
-*移动端深色主题下的 StartPage 界面*
+*移动端深色主题下的 Home Page 界面*
 
 <img src="Screenshots/setting-mobile-dark.png" alt="Settings Mobile Dark" width="400"/>
 
@@ -110,7 +110,7 @@
 ### 设置置顶笔记
 
 1. 打开 Obsidian 设置。
-2. 找到"StartPage"设置选项卡。
+2. 找到"Home Page"设置选项卡。
 3. 点击"选择笔记"按钮。
 4. 在弹出的搜索框中输入笔记名称进行模糊搜索。
 5. 选择要置顶的笔记，它会显示在首页的"置顶笔记"部分。
